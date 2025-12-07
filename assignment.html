@@ -1,0 +1,514 @@
+<!doctype html>
+<html>
+<head>
+
+<style>/* Stylesheet 1 */
+body {
+    font: 100% Lucida Sans, Verdana;
+    margin: 20px;
+    line-height: 26px;
+}
+.container {
+    xmin-width: 900px;
+}
+.wrapper {
+
+}
+
+#top {
+    background-color: #04AA6D;
+    padding: 15px;
+    border-radius:4px;
+    color: #fff;
+    height: 80px;
+}
+
+h1, p {
+    padding: 0;
+    margin: 0;
+}
+
+p {
+    font-size: 15px;
+}
+
+.wrapperMenu {
+    display: flex;
+    flex-direction: row;
+
+}
+
+#menubar {
+
+}
+
+#main {
+    width: 100px;
+}
+</style>
+
+<style>/* stylebar 1: */
+body {
+    background-color: #d14831;
+}
+
+boby {
+            font-family: 100% lucida, Arial, Verdana;
+            line-height: 26px
+        }
+
+        .container {
+            x-min-width: 900px
+        }
+        
+        .wrapper {
+            position: relative;
+            overflow: auto;
+        }
+
+        #top #sidebar, #bottom, .menuitem {
+            background-color: #f0709aff;
+            padding: 10px
+            border-box: 1px solid;
+            border-radius: 4px;
+            margin: 4px;
+        }
+
+        #top {
+            background-color: none;
+            padding: 15px;
+            border: none;
+            border-radius: 4px;
+            margin: 4px;
+            text-align: left;
+            font-size: 30px;
+        }
+        #menubar {
+            width: 200px;
+            float: left;
+
+        }
+
+        #main {
+            padding: 10px;
+            margin: 0, 210px;
+            
+        }
+
+        #siderbar {
+            background-color: #148caaff;
+            color: #000;
+            padding: 10px;
+            border: 1px solid;
+            border-radius: 5px;
+            text-align: center;
+            bottom: 0;
+            top: 0;
+            right: 0;
+            position: absolute;
+        }
+
+        #bottom {
+            border: 1px solid;
+            background-color: #f1f1f1
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            line-height: 14px;
+        }
+
+        #top h1, #top p, #menulist {
+            margin: 0;
+            padding: 0;
+        }
+
+        .menuitem {
+            background-color: #f1f2f1;
+            border: 1px solid #d3d4d7;
+            list-style-type: none;
+            padding: 2px;
+            cursor: pointer;
+        }
+
+        .menuitem:hover {
+            background-color: #ffffffff;
+        }
+
+        .menuitem:first-child {
+            background-color: #04AA6D;
+            color: white;
+            font-weight: blod;
+        }
+
+        a {
+            color: #000000;
+            text-decoration: underline;
+        }
+
+        a:hover {
+            text-decoration: active;
+        }
+
+        @media (max-width: 800px) {
+            #siderbar {
+                width: auto;
+                position: relative;
+            }
+
+            #main {
+                margin-right: 0;
+            }
+
+        }
+        @media (max-width: 600px) {
+            #menubar {
+                width: auto;
+                float: none
+            }
+
+            #main {
+                margin: 0;
+            }
+
+        }
+        </style>
+
+        <style>/* stylebar 2: */
+        boby {
+            font-family: Verdana;
+            line-height: 20px
+        }
+
+        .container {
+            x-min-width: 900px
+        }
+
+        .wrapper {
+            position: relative;
+            overflow: active;
+        }
+
+        #top {
+           color: #ffffff;
+           padding: 15px
+           font-size: 30px;
+           line-height: 26px
+        }
+
+        #top h1 {
+            margin: 0;
+            line-height: 50px;
+        }
+
+        #menubar {
+            width: 190px;
+            float: right;
+        }
+
+        #main {
+            padding: 10px;
+            background-color: #ffffff;
+            font-family: 80% Arial;
+            color: #000;
+        }
+
+        #main h1, #main h2 {
+            color: #d14831
+        }
+
+        #siderbar {
+            background-color: #4d65d1ff;
+            color: #d14831;
+            padding: 10px;
+            border: 1px solid;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        #bottom {
+            text-align: center;
+            padding: 10px;
+            font-size: 14px
+            color: #ffffff;
+        }
+
+        .menulist {
+            padding: 0;
+            font-family: 16px Verdana;
+        }
+
+        .menuitem {
+            width: 155px;
+            background-color: #0e25f3ff;
+            border: 1px solid #d14831;
+            border-radius: 40px;
+            color: #ffffff;
+            list-style-type: none;
+            margin: 10px
+            padding: 15px;
+            text-align: center:
+            cursor: pointer;
+        }
+
+        .menuitem:nth-child(2) {
+            background-color: rgb(179, 0, 60);
+            color: #d14836;
+            font-weight: blod
+        }
+
+        .menuitem:hover {
+            background-color: #ffffff;
+            color: #d14831
+        }
+
+        a {
+            color: #d14831;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+        </style>
+
+        <style>/* stylebar 3: */
+        boby {
+            font-family: 100% Verdana;
+            margin: 20px;
+            line-height: 26px;
+        }
+
+        .container {
+            x-min-width: 900px
+        }
+
+        .wrapper {
+            position: relative;
+            overflow: auto;
+        }
+
+        #siderbar {
+            background-color: none;
+            border: 1px solid #d4d4d4
+            padding-left: 10px
+        }
+
+        #bottom {
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            line-height: 14px;
+        }
+
+        h1, h2, h3 {
+           color: #e4ebe4ff
+        }
+        
+        #menulist {
+            padding: 0;
+            position: relative;
+            overflow: auto;
+        }
+
+        .menuitem {
+            width: 165px;
+            float: left;
+            background-color: #555555
+            color: #ffffff;
+            list-style-type: none;
+            margin: 4px;
+            padding: 2px;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .menuitem:nth-child(3) {
+            background-color: #04AA6D
+        }
+
+        .menuitem:hover {
+            background-color: #000;
+        }
+
+        a {
+            color: #000000;
+        }
+
+        a:hover {
+            color: #c75454ff
+        }
+        </style>
+
+        <style>
+        boby {
+            font-family: 100% Arial;
+            margin: 20px;
+            line-height: 26px;
+            background-color: #000000
+        }
+
+        .container {
+            x-min-width: 900px
+        }
+
+        .wrapper {
+            position: relative;
+            overflow: auto;
+        }
+
+        #top {
+            color: #84c754
+            padding: 15px
+        }
+
+        #main {
+            padding: 10px;
+            color: #84c754
+        }
+
+        #siderbar {
+            color: #ffffff;
+            border: 1px solid #ffffff
+            border-radius: 4px;
+            padding: 10px;
+            width: 320px;
+            top: 0;
+            right: 0;
+            position: absolute;
+            font-size: 30px;
+            line-height: 20px;
+        }
+
+        #bottom {
+            border: none;
+            border-radius: 5px;
+            color: #f5f59f;
+            text-align: center;
+            padding: 10;
+            font-size: 14px;
+            line-height: 14px;
+        }
+
+        #top h1,#top p,  {
+            margin: 0;
+        }
+
+        .menuitem {
+           color: #84c754
+            cursor: pointer;
+        }
+
+          .menuitem:nth-child(4) {
+            color: white;
+            font-weight: blod;
+        }
+
+        .menuitem:hover {
+          color: #270cbeff
+        }
+      
+        a {
+            color: #d80808ff
+        }
+
+        a:hover {
+            color: #fd8a3eff;
+        }
+
+        @media (max-width: 600px) {
+            #siderbar {
+                width: auto;
+                margin-bottom: 10px;
+                position: relative;
+            }
+        }
+</style>
+
+</head>
+<body>
+
+<div class="container wrapper">
+  <div id="top">
+    <h1>Welcome To My Screenpage<h1>
+    <p>Use the menu to select different stylebar</p>
+  </div>
+  <div class="wrapper">
+   <div id="menubar">
+     <ul id="menulist">
+       <li class="menuitem" onclick="reStyle(0)">Stylebar 1
+       <li class="menuitem" onclick="reStyle(1)">Stylebar 2
+       <li class="menuitem" onclick="reStyle(2)">Stylebar 3
+       <li class="menuitem" onclick="reStyle(3)">Stylebar 4
+       <li class="menuitem" onclick="noStyles()">No Stylebar
+     </ul>
+    </div>
+    <div id="main">
+      <h1>Some Page different Stylebar</h1>
+        <p>This is how different stylebars can change the layout of your HTML page. You can change the layout of this page by selecting different stylebars in the menu, or by selecting one of the following links:<br>
+      <a href="#" onclick="reStyle(0);return false">Stylebar1</a>,
+      <a href="#" onclick="reStyle(1);return false">Stylebar2</a>,
+      <a href="#" onclick="reStyle(2);return false">Stylebar3</a>,
+      <a href="#" onclick="reStyle(3);return false">Stylebar4</a>.
+      </p>
+       <h2>No Styles</h2>
+      <p>This page uses DIV elements to group different sections of the HTML page. Click here to see how the page looks like with no stylesheet:<br><a href="#" onclick="noStyles();return false">No Stylesheet</a>.</p>
+   </div>
+    <div id="sidebar">
+      <h3>Side-Bar</h3>
+        <p>The production of a project of this kind has not always been without concern effortsof the people around.
+         It is in regards of this that i used the medium to register my appreciations for the immense contribution
+         and support of a number of person who had in one way or the other seen the realization of this project work.
+         I acknowledge God Almighty for His protection and guidance over my life, of a particular mention is my indis
+         pensable supervisor, mal. Habib shebu and his wonderful Families for his effort to see that this project is of
+         the best standard.</p>
+    </div>
+  </div>  
+  
+  <div id="bottom">
+    The production of a project of this kind has not always been without concern effortsof the people around. It is in regards of this that i used the medium to register my appreciations for the immense contribution the best standard. and support of a number of person who had in one way or the other seen the realization of this project work. I acknowledge God Almighty for His protection and guidance over my life, of a particular mention is my indis pensable supervisor, mal. Habib shebu and his wonderful Families for his effort to see that this project is of.
+  </div>
+</div>
+
+<script>
+function noStyles() {
+    document.styleSheets[0].disabled = true;
+    document.styleSheets[1].disabled = true;
+    document.styleSheets[2].disabled = true;
+    document.styleSheets[3].disabled = true;
+
+}
+
+function reStyle(n) {
+    noStyles();
+    console.log("Style Sheet", document);
+    document.styleSheets[n].disabled = false;
+}
+
+function closeBlackdiv() {
+    var blackdiv, stylediv;
+    blackdiv = document.getElementById("blackdiv")
+    blackdiv.parentNode.removeChild(blackdiv);
+    stylediv = document.getElementById("stylediv")
+    stylediv.parentNode.removeChild(stylediv);
+}
+
+function showStyle(n) {
+var div, text, blackdiv;
+blackdiv = document.createElement("DIV");
+blackdiv.setAttribute("style","background-color:#000000;position:absolute;width:100%;height:100%;top:0;opacity:0.5;margin-left:-20px;");
+blackdiv.setAttribute("id","blackdiv");
+blackdiv.setAttribute("onclick","closeBlackdiv()");
+document.body.appendChild(blackdiv);
+div = document.createElement("DIV");
+div.setAttribute("id","stylediv");
+div.setAttribute("style","background-color:#ffffff;padding-left:5px;position:absolute;width:auto;height:auto;top:100px;bottom:50px;left:200px;right:200px;overflow:auto;font-family: monospace; white-space: pre;line-height:16px;");
+text = document.createTextNode(document.getElementsByTagName("STYLE")[n].innerHTML);
+div.appendChild(text);
+document.body.appendChild(div);
+//alert(document.getElementsByTagName("STYLE")[n].innerHTML);
+}
+reStyle(0);
+</script>
+</body>
+
+</html>

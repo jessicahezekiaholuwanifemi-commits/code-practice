@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta name="viweport" content="width=devices-width, intial-scale=1.0">
+    <style>
+        body {margin: 0;}
+    ul.sidenav {
+            list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  width: 25%;
+  background-color: #000;
+  position: auto;
+  height: 100%;
+        }
+ul.sidenav li {float: center;}
+
+ul.sidenav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+div.content {
+  margin-left: 25%;
+  padding: 1px 16px;
+  height: 1000px;
+}
+
+ul.sidenav li a:hover:not(.active) {background-color: #111;}
+
+ul.sidenav li a.active {background-color: #04AA6D;}
+
+ul.sidenav li.center {float: center;}
+
+@media screen and (max-width: 60px) {
+  ul.sidenav li.center, 
+  ul.sidenav li {float: none;}
+}
+</style>
+</head>
+<body>
+
+<ul class="sidenav">
+     <li><a class="active" href="#home">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#profile">Profile</a></li>
+  <li><a href="account">Account</a></li>
+</ul>
+        <title>Oga Jessica</title>
+        <style>
+            body {
+                background-color: brown;
+            }
+
+            .header {
+                color: blue;
+            }
+
+            .body {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <p class="header">Hello Oga Jessica!</p>
+        <p class="body">This is Oga Jessica. And we will be styling Oga Jessica with CSS.</p>
+    </body>
+</html>

@@ -1,0 +1,139 @@
+<!DECTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+        <!-- ... -->
+    </head>
+    <body>
+        <form id="form">
+            <!-- ... -->
+             <button type="submit">Submit</button>
+             <button type="previous">previous</button>
+        </form>
+        <script>
+            const form = document.getElementById('Form');
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const name = document.getElementById('name') .value;
+                const last name = document.getElementById('last name') .value;
+                const 'phone number' = document.getElementById('phone number') .value;
+                const email = document.getElementById('email') .value
+                const nin = document.getElementById('nin') .value;
+                const gender = document.getElementById('gender') .value;
+                const date of birthday = document.getElementById('date of birthday') .value;
+                const home address = document.getElementById('home address') .value;
+                const address = document.getElementById('address') .value;
+                const state of origin = document.getElementById('state of origin') .value;
+                const lga = document.getElementById('lga') .value;
+                const next of kin full name = document.getElementById('next of kin full name') .value;
+                const phone number = document.getElementById('phone number') .value;
+                const address = document.getElementById('address') .value;
+                const email* = document.getElementById('email*') .value;
+                const response = awit fetch('/submit', /'previous' {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ names, phone number, email, nin, gender, date of birthday, home address, address, state of origin, lga, nest of kin name, phone number, address, email*})
+                });
+                const data = await response.json();
+                console.log(data);
+            });
+            </script>
+            </body>
+            <body>
+        <style>
+            /* Add some basic styling */
+            body {
+                font-family: Arial, sans-serif:
+            }
+            form {
+                width: 50%
+                margin: 40px auto;
+                padding: 20px;
+                border: 1px solid #ccc;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            }
+            label {
+                display: block;
+                margin-bottom: 10px;
+            }
+            input [type="text"], input[type="email"] {
+                width: 100%;
+                height: 40px;
+                margin-bottom: 20px;
+                padding: 10px;
+                border: 1px solid #ccc;
+            }
+            button[type="submit"] button[type="Previours"] {
+                background-color: #4CAF50;
+                color: #fff
+                padding: 10px, 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            </style>
+            </head>
+            <body>
+                <form>
+                    <label for="name">First name:</label>
+                    <input type="text" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Last name:</label>
+                    <input type="text" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Phone Number:</label>
+                    <input type="text" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Email address</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">NIN:</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Gender:</label>
+                    <input for="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="date of birthday">Date of Birthday:</label>
+                    <input type="date" id="birthday" name="birthday"><br>
+                    <p></p>
+                    <label for="name">Home address:</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Address:</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="fname">State of Origin:</label>
+                    <select id="state origin" name="state origin">
+                        <option value="select">select:</option>
+                        <option value="Nasarawa">Nasarawa:</option>
+                        <option value="Kano">Kano:</option>
+                        <option value="kadona">kaduna:</option>   
+                        <option value="Nager">Nager:</option>
+                    </select>
+                    <p></p>
+                    <label for="name">LGA:</label>
+                    <select id="LGA" name="LGA">
+                        <option value="select">select:</option>
+                        <option value="keffi">keffi:</option>
+                        <option value="lafia">lafia:</option>
+                        <option value="obi">obi:</option>
+                        <option value="nasarawa eggo">nasarawa eggon:</option>
+                        <option value="nasarawa toto">nasarawa toto:</option>
+                        <option value="karu">karu:</option>
+                         </select>
+                         <p></p>
+                    <label for="name">Next of Kin Full Name</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Phone Number</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Address</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                    <p></p>
+                    <label for="name">Email*</label>
+                    <input type="name" id="name" name="name" value=""><br>
+                        </form>
+                    </body>
+                    <html>
